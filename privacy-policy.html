@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Privacy policy for SnapText – Copy Text from Screen."
+    >
+    <title>SnapText – Copy Text from Screen Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #172033;
+        background: #f5f7fb;
+      }
+
+      body {
+        margin: 0;
+        padding: 40px 18px;
+        line-height: 1.65;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 32px;
+        border: 1px solid #dce3ee;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 8px 28px rgb(23 32 51 / 7%);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin-top: 0;
+        color: #1d4ed8;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 1.15rem;
+      }
+
+      .updated {
+        color: #526078;
+      }
+
+      @media (max-width: 520px) {
+        body {
+          padding: 16px 10px;
+        }
+
+        main {
+          padding: 22px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">
+        <strong>SnapText – Copy Text from Screen</strong><br>
+        Effective date: December 4, 2026
+      </p>
+
+      <p>
+        SnapText lets you select an area of the current browser tab, recognize text in that area,
+        and copy the result. The extension is designed to process captures on your device.
+      </p>
+
+      <h2>Information the extension processes</h2>
+      <ul>
+        <li>
+          <strong>Screen capture:</strong> When you start a capture, the extension temporarily holds
+          an image of the visible tab in extension memory so it can recognize the selected region.
+          The image is not saved to capture history.
+        </li>
+        <li>
+          <strong>Recognized text:</strong> OCR is performed on-device using the Tesseract
+          WebAssembly engine bundled with the extension. When Auto Copy is enabled, recognized text
+          is written to your clipboard.
+        </li>
+        <li>
+          <strong>Capture history:</strong> When Capture History is enabled, the extension stores
+          recognized text, confidence, language, capture time, and the page title and URL in
+          Chrome's local extension storage. History is limited to the configured number of recent
+          captures (25 by default). You can disable history, delete individual entries, or clear it
+          in the extension.
+        </li>
+        <li>
+          <strong>Preferences:</strong> Settings such as language, processing mode, theme, and
+          shortcut are stored using Chrome's sync storage. If Chrome Sync is enabled for extensions,
+          Chrome may synchronize these preferences through your Google account.
+        </li>
+        <li>
+          <strong>OCR language data:</strong> The extension may cache OCR language data in local
+          browser storage so it can be reused. This cache does not contain your captured image or
+          recognized text.
+        </li>
+      </ul>
+
+      <h2>How information is used and shared</h2>
+      <p>
+        Screen images and recognized text are used only to provide the capture, OCR, clipboard, and
+        optional history features. SnapText does not send captured images, recognized text, page
+        content, clipboard contents, or browsing activity to the extension publisher or to
+        third-party servers. The extension does not use advertising, analytics, or tracking
+        services.
+      </p>
+      <p>
+        Preferences stored through Chrome Sync are handled by Chrome according to your Chrome Sync
+        settings. SnapText itself does not operate a server or receive those synchronized settings.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li>
+          <strong>activeTab:</strong> Accesses and captures the visible tab after you start a
+          capture.
+        </li>
+        <li>
+          <strong>scripting:</strong> Displays the selection interface on the tab you choose.
+        </li>
+        <li>
+          <strong>offscreen:</strong> Runs OCR and clipboard operations in an extension document.
+        </li>
+        <li>
+          <strong>storage:</strong> Saves your preferences and, when enabled, capture history.
+        </li>
+        <li>
+          <strong>clipboardWrite:</strong> Copies recognized text when Auto Copy is enabled or when
+          you choose a copy action.
+        </li>
+      </ul>
+
+      <h2>Your choices and deleting information</h2>
+      <p>
+        You can turn off Auto Copy and Capture History in the extension settings. You can remove
+        individual history entries, clear all history, or reset extension settings. You can also
+        manage clipboard contents using your operating system. Removing the extension deletes its
+        locally stored extension data according to Chrome's behavior.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If the extension's data practices change, this policy will be updated before or when those
+        changes take effect. The effective date above indicates the latest revision.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or requests, contact the publisher through the
+        <a href="https://github.com/vishwavj-PM">GitHub profile</a>.
+      </p>
+    </main>
+  </body>
+</html>
