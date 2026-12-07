@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snaptext Edge-Case OCR Fixture</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(280px, 1fr)); gap: 16px; }
+      .card { border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; background: #fff; }
+      .tiny { font-size: 9px; letter-spacing: 0.2px; }
+      .huge { font-size: 48px; font-weight: 800; line-height: 1.1; }
+      .blurry { filter: blur(0.9px); font-size: 20px; }
+      .vertical { writing-mode: vertical-rl; font-size: 20px; height: 140px; }
+      .dark-box { background: #0f172a; color: #f8fafc; padding: 16px; border-radius: 8px; }
+      .glass-box {
+        background: linear-gradient(135deg, rgba(15, 108, 189, 0.2), rgba(255, 255, 255, 0.4));
+        backdrop-filter: blur(8px);
+        padding: 16px;
+        border-radius: 8px;
+      }
+      .subtitle-bar {
+        background: rgba(0, 0, 0, 0.78);
+        color: #ffeb3b;
+        padding: 10px 16px;
+        font-size: 22px;
+        font-weight: 700;
+        text-align: center;
+      }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      th, td { border: 1px solid #94a3b8; padding: 6px 10px; text-align: left; }
+    </style>
+  </head>
+  <body>
+    <h1>Snaptext Edge Cases</h1>
+    <div class="grid">
+      <div class="card" id="box-light">
+        <h2>Light Background &amp; Tiny Font</h2>
+        <p class="tiny">Invoice INV-2026-9941 Total $420.50</p>
+      </div>
+
+      <div class="card">
+        <h2>Huge Font</h2>
+        <div class="huge" id="box-huge">SNAPTEXT</div>
+      </div>
+
+      <div class="card">
+        <h2>Blurry Text</h2>
+        <p class="blurry" id="box-blurry">Blurred OCR sample 2026</p>
+      </div>
+
+      <div class="card">
+        <h2>Vertical Text</h2>
+        <div class="vertical" id="box-vertical">VERTICAL</div>
+      </div>
+
+      <div class="dark-box" id="box-dark">
+        <h2>Dark Terminal</h2>
+        <pre><code>npm run build &amp;&amp; npm test</code></pre>
+      </div>
+
+      <div class="glass-box" id="box-transparent">
+        <h2>Transparent Glass</h2>
+        <p>support@snaptext.local</p>
+      </div>
+
+      <div class="card">
+        <h2>Canvas Element</h2>
+        <canvas id="ocr-canvas" width="320" height="80"></canvas>
+      </div>
+
+      <div class="card">
+        <h2>SVG Text</h2>
+        <svg id="ocr-svg" width="320" height="80" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="80" fill="#eef2ff" />
+          <text x="16" y="48" font-size="24" font-family="Arial" fill="#1e293b">SVG Vector 12345</text>
+        </svg>
+      </div>
+
+      <div class="card">
+        <h2>Table Data</h2>
+        <table>
+          <thead><tr><th>Item</th><th>Qty</th><th>Price</th></tr></thead>
+          <tbody><tr><td>License</td><td>2</td><td>$99</td></tr></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Video Subtitle Simulation</h2>
+        <div class="subtitle-bar" id="box-subtitle">Welcome to Snaptext local OCR</div>
+      </div>
+    </div>
+
+    <script>
+      const canvas = document.getElementById('ocr-canvas');
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, 320, 80);
+      ctx.fillStyle = '#111827';
+      ctx.font = 'bold 24px Arial';
+      ctx.fillText('CANVAS OCR TEST', 16, 48);
+    </script>
+  </body>
+</html>

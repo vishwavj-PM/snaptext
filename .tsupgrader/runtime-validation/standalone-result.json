@@ -1,0 +1,132 @@
+{
+  "planHash": "96466b0ad05957f7fd7f89a8028f3aee7e882012ac783d8d42817e1a81713f3e",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-04T13:22:26.8335648Z",
+  "retryCount": 2,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 52726,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E snaptext@1.0.0 typecheck\r\n\u003E tsc --noEmit\r\n\r\n",
+        "durationMs": 5788
+      },
+      {
+        "name": "lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "\r\n\u003E snaptext@1.0.0 lint\r\n\u003E eslint .\r\n\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\components\\HistoryList.tsx\r\n   1:8   error  Imports \u0022React\u0022 are only used as type                                                                               @typescript-eslint/consistent-type-imports\r\n  30:22  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  51:30  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  64:32  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  87:32  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\components\\LanguageSelect.tsx\r\n   1:1   error  All imports in the declaration are only used as types. Use \u0060import type\u0060                                            @typescript-eslint/consistent-type-imports\r\n  24:24  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\components\\ShortcutRecorder.tsx\r\n   1:8   error    Imports \u0022React\u0022 are only used as type                                                                               @typescript-eslint/consistent-type-imports\r\n  32:42  warning  Unnecessary conditional, value is always truthy                                                                     @typescript-eslint/no-unnecessary-condition\r\n  32:53  warning  Unnecessary optional chain on a non-nullish value                                                                   @typescript-eslint/no-unnecessary-condition\r\n  42:26  error    Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  55:26  error    Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\components\\StatusBanner.tsx\r\n  1:1  error  All imports in the declaration are only used as types. Use \u0060import type\u0060  @typescript-eslint/consistent-type-imports\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\components\\ToggleSwitch.tsx\r\n   1:1   error  All imports in the declaration are only used as types. Use \u0060import type\u0060                                            @typescript-eslint/consistent-type-imports\r\n  39:24  error  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n\r\nC:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext\\src\\content\\overlayController.ts\r\n  133:24  warning  Unnecessary optional chain on a non-nullish value                                                                   @typescript-eslint/no-unnecessary-condition\r\n  185:52  error    Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  234:47  error    Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression\r\n  403:42  error    Invalid type \u0022number\u0022 of template literal expression                                                                @typescript-eslint/restrict-template-expressions\r\n  404:41  error    Invalid type \u0022number\u0022 of template literal expression                                                                @typesc\n\u2026[truncated]",
+        "durationMs": 13380
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E snaptext@1.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mC:/Users/EC4319/.gemini/antigravity/scratch/snaptext\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m tests/unit/clipboard.test.ts \u001B[2m(\u001B[22m\u001B[2m4 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 51\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/unit/coordinates.test.ts \u001B[2m(\u001B[22m\u001B[2m5 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 20\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/unit/ocrEngine.test.ts \u001B[2m(\u001B[22m\u001B[2m5 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 89\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/unit/storage.test.ts \u001B[2m(\u001B[22m\u001B[2m3 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 93\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/integration/captureCoordinator.test.ts \u001B[2m(\u001B[22m\u001B[2m5 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 35\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/unit/preprocessor.test.ts \u001B[2m(\u001B[22m\u001B[2m9 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 43\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/integration/popupAndOptions.test.tsx \u001B[2m(\u001B[22m\u001B[2m3 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[33m 1270\u001B[2mms\u001B[22m\u001B[39m\r\n   \u001B[33m\u001B[2m\u2713\u001B[22m\u001B[39m PopupApp \u0026 OptionsApp UI integration\u001B[2m \u003E \u001B[22mrenders PopupApp with Capture Screen, switches language, searches \u0026 deletes history \u001B[33m835\u001B[2mms\u001B[22m\u001B[39m\r\n   \u001B[33m\u001B[2m\u2713\u001B[22m\u001B[39m PopupApp \u0026 OptionsApp UI integration\u001B[2m \u003E \u001B[22mpersists theme, dark mode, processing mode dropdown, and resets settings in OptionsApp \u001B[33m337\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m tests/unit/postprocessor.test.ts \u001B[2m(\u001B[22m\u001B[2m3 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 5\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m8 passed\u001B[39m\u001B[22m\u001B[90m (8)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m37 passed\u001B[39m\u001B[22m\u001B[90m (37)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 18:51:49\r\n\u001B[2m   Duration \u001B[22m 13.82s\u001B[2m (transform 1.25s, setup 4.79s, collect 8.68s, tests 1.60s, environment 18.24s, prepare 2.33s)\u001B[22m\r\n\r\n",
+        "durationMs": 17990,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 37,
+          "testsPassed": 37,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "extension-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E snaptext@1.0.0 build\r\n\u003E node scripts/build.mjs\r\n\r\n[Snaptext] Generating icons...\r\n[Snaptext] Building extension pages (popup, options, offscreen)...\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 1642 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32msrc/offscreen/index.html                    \u001B[39m\u001B[1m\u001B[2m  0.50 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  0.29 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32msrc/options/index.html                      \u001B[39m\u001B[1m\u001B[2m  0.63 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  0.36 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32msrc/popup/index.html                        \u001B[39m\u001B[1m\u001B[2m  0.72 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  0.39 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/useTheme-gMJiXH6r.css                \u001B[39m\u001B[1m\u001B[2m 24.72 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  4.90 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/chunks/errors-UIpE3vTk.js            \u001B[39m\u001B[1m\u001B[2m  2.16 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  1.04 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/chunks/clipboardService-DHZreuDP.js  \u001B[39m\u001B[1m\u001B[2m  3.30 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  1.61 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/popup-0aDlkkmu.js                    \u001B[39m\u001B[1m\u001B[2m 11.89 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  3.99 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/options-BJHLDv3X.js                  \u001B[39m\u001B[1m\u001B[2m 15.46 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  4.71 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/offscreen-Dsh-st0R.js                \u001B[39m\u001B[1m\u001B[2m 30.07 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 12.27 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/chunks/useTheme-D49ZJnDB.js          \u001B[39m\u001B[1m\u001B[2m162.09 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 51.92 kB\u001B[22m\r\n\u001B[32m\u2713 built in 4.41s\u001B[39m\r\n[Snaptext] Building background service worker...\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 17 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[36mbackground.js  \u001B[39m\u001B[1m\u001B[2m19.43 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 5.59 kB\u001B[22m\r\n\u001B[32m\u2713 built in 1.06s\u001B[39m\r\n[Snaptext] Building content overlay script...\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 20 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[36mcontent.js  \u001B[39m\u001B[1m\u001B[2m35.55 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 10.09 kB\u001B[22m\r\n\u001B[32m\u2713 built in 1.15s\u001B[39m\r\n[Snaptext] Bundling local Tesseract WASM \u0026 traineddata assets...\r\n[Snaptext] Build complete -\u003E dist/\r\n",
+        "durationMs": 22914
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "typecheck",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "typecheck"
+        ],
+        "cwd": "C:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "lint",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "extension-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\EC4319\\.gemini\\antigravity\\scratch\\snaptext",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

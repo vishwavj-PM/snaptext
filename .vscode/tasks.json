@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check Git runtime",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"git --version & if exist .vscode\\tasks.json del .vscode\\tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
