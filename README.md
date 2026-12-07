@@ -5,7 +5,7 @@
 
 ---
 
-## Features
+## Features and functions
 
 - **Instant Workflow**: Click extension icon or press `Alt+C` → screen dims → crosshair cursor → drag selection → automatic OCR → `"Copied ✓"` toast → paste anywhere.
 - **High-FPS Shadow DOM Overlay**: Isolated from host page CSS, 60 FPS `requestAnimationFrame` selection, corner-handle resize, drag-to-move, `Space` to reposition mid-drag, **Pin Overlay** mode, and **Batch Capture** mode.
@@ -171,3 +171,5 @@ npm run test:e2e
 
 MIT © 2026 Snaptext Contributors — see [LICENSE](LICENSE).
 "# Snaptext" 
+
+
